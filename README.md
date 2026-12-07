@@ -72,7 +72,7 @@ document_extractor/
 Place your target documents in `data/input/` and run the module using `uv run`:
 
 ```bash
-uv run python -m document_extractor.pipeline --input data/input/sample.pdf --output data/output/
+uv run extractor.py
 ```
 
 ### 2. Example Code (`extractor.py`)
@@ -103,9 +103,15 @@ def load_document(file_path: str, do_ocr: bool = True):
     return loader.load()
 
 
+def main():
+    docs = load_document("data/input/2408.09869v5.pdf")
+    #print(docs[0].page_content[:500])
+    for doc in docs:
+        print(doc.page_content[:500])  # Print the first 500 characters of each document
+        print("-" * 80)  # Separator between documents
+
 if __name__ == "__main__":
-    docs = load_document("data/input/sample.pdf")
-    print(docs[0].page_content[:500])
+    main()
 ```
 
 ---
