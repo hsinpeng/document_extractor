@@ -1,0 +1,20 @@
+[project]
+name = "document-extractor"
+version = "0.1.0"
+description = "`document_extractor` converts complex documents (PDF, DOCX, PPTX, HTML, images) into clean Markdown or layout-aware chunks, enabling downstream LLM structured extraction and Retrieval-Augmented Generation (RAG)."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cpu" },
+]
+torchvision = [
+    { index = "pytorch-cpu" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
