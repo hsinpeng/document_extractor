@@ -4,7 +4,11 @@ version = "0.1.0"
 description = "`document_extractor` converts complex documents (PDF, DOCX, PPTX, HTML, images) into clean Markdown or layout-aware chunks, enabling downstream LLM structured extraction and Retrieval-Augmented Generation (RAG)."
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "langchain-docling[local]>=3.0.0",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+]
 
 [tool.uv.sources]
 torch = [

@@ -24,7 +24,7 @@ def load_document(file_path: str, do_ocr: bool = True):
 
 
 def main():
-    docs = load_document("data/input/sample.pdf")
+    docs = load_document("data/input/2408.09869v5.pdf")
     #print(docs[0].page_content[:500])
     for doc in docs:
         print(doc.page_content[:500])  # Print the first 500 characters of each document
